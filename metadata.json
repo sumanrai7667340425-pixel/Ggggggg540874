@@ -1,0 +1,6 @@
+{
+  "name": "WATCHPAY STUDIO - Live Orders & Payout Gateway",
+  "description": "Real-time order processing platform with live sold-out inventory simulation, 5.9% cashback, dynamic deposits & withdrawals, push notifications, and high-capacity admin console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,779 @@
+{
+  "users": [
+    {
+      "id": "656625",
+      "username": "Kavita Sharma",
+      "mobile": "9811223344",
+      "password": "newpassword99",
+      "referralCode": "656625",
+      "referredBy": "237645",
+      "balance": 9500,
+      "totalDeposit": 2500,
+      "totalWithdrawal": 0,
+      "totalCommission": 0,
+      "totalOrdersClaimed": 3,
+      "totalInvited": 0,
+      "registeredAt": "2026-10-16 05:36:33",
+      "status": "active",
+      "browserInfo": "curl/7.88.1",
+      "device": "Mobile / Desktop",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "879557",
+      "username": "TestReferee",
+      "mobile": "9876543210",
+      "password": "password123",
+      "referralCode": "879557",
+      "referredBy": "237645",
+      "balance": 1287,
+      "totalDeposit": 1587,
+      "totalWithdrawal": 0,
+      "totalCommission": 0,
+      "totalOrdersClaimed": 2,
+      "totalInvited": 0,
+      "registeredAt": "2026-10-16 04:43:21",
+      "status": "active",
+      "browserInfo": "curl/7.88.1",
+      "device": "Android Phone",
+      "ipAddress": "127.0.0.1"
+    },
+    {
+      "id": "237645",
+      "username": "pay_master_76",
+      "mobile": "7667340425",
+      "password": "password123",
+      "referralCode": "237645",
+      "balance": 0,
+      "totalDeposit": 5680,
+      "totalWithdrawal": 6071,
+      "totalCommission": 255.6,
+      "totalOrdersClaimed": 14,
+      "totalInvited": 4,
+      "registeredAt": "2026-10-10 11:15:30",
+      "status": "active",
+      "browserInfo": "Chrome / Android Mobile",
+      "device": "Redmi / Xiaomi Handset",
+      "ipAddress": "152.58.41.89"
+    },
+    {
+      "id": "237646",
+      "username": "vikram_singh",
+      "mobile": "9823418290",
+      "password": "password123",
+      "referralCode": "237646",
+      "referredBy": "237645",
+      "balance": 1450,
+      "totalDeposit": 12000,
+      "totalWithdrawal": 14200,
+      "totalCommission": 712.5,
+      "totalOrdersClaimed": 5,
+      "totalInvited": 0,
+      "registeredAt": "2026-10-11 09:12:00",
+      "status": "active",
+      "browserInfo": "Chrome / Windows 11",
+      "device": "Laptop / PC",
+      "ipAddress": "103.21.144.12"
+    },
+    {
+      "id": "237647",
+      "username": "amit_kumar",
+      "mobile": "9123456780",
+      "password": "password123",
+      "referralCode": "237647",
+      "referredBy": "237645",
+      "balance": 2300,
+      "totalDeposit": 8500,
+      "totalWithdrawal": 7000,
+      "totalCommission": 480,
+      "totalOrdersClaimed": 3,
+      "totalInvited": 0,
+      "registeredAt": "2026-10-12 14:45:10",
+      "status": "active",
+      "browserInfo": "Safari / iPhone 15",
+      "device": "Apple iPhone",
+      "ipAddress": "117.200.32.55"
+    },
+    {
+      "id": "237648",
+      "username": "amit_kumar_p",
+      "mobile": "9938210382",
+      "referralCode": "237648",
+      "balance": 2840,
+      "totalDeposit": 25000,
+      "totalWithdrawal": 27500,
+      "totalCommission": 1475,
+      "totalOrdersClaimed": 42,
+      "registeredAt": "2026-10-12 18:22:15",
+      "status": "active",
+      "browserInfo": "Samsung Browser / Android",
+      "device": "Samsung Galaxy S23",
+      "ipAddress": "157.34.88.19",
+      "totalInvited": 0
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord_119",
+      "orderNumber": "835274",
+      "amount": 119,
+      "bonus": 7,
+      "cashbackPercent": 5.9,
+      "platform": "1WIN",
+      "status": "AVAILABLE",
+      "createdAt": "2026-10-23T07:10:13.036Z"
+    },
+    {
+      "id": "ord_1001",
+      "orderNumber": "508769",
+      "amount": 587,
+      "bonus": 35,
+      "cashbackPercent": 5.9,
+      "platform": "PARIMATCH",
+      "status": "AVAILABLE",
+      "createdAt": "2026-10-16T04:43:21.291Z"
+    },
+    {
+      "id": "ord_1002",
+      "orderNumber": "309240",
+      "amount": 987,
+      "bonus": 58,
+      "cashbackPercent": 5.9,
+      "platform": "STAKE",
+      "status": "AVAILABLE",
+      "createdAt": "2026-10-16T04:42:51.291Z"
+    },
+    {
+      "id": "ord_1003",
+      "orderNumber": "357976",
+      "amount": 954,
+      "bonus": 56,
+      "cashbackPercent": 5.9,
+      "platform": "1WIN",
+      "status": "AVAILABLE",
+      "createdAt": "2026-10-16T04:42:21.291Z"
+    },
+    {
+      "id": "ord_1004",
+      "orderNumber": "309733",
+      "amount": 1207,
+      "bonus": 71,
+      "cashbackPercent": 5.9,
+      "platform": "1XBET",
+      "status": "AVAILABLE",
+      "createdAt": "2026-10-16T04:41:51.291Z"
+    },
+    {
+      "id": "ord_1005",
+      "orderNumber": "446652",
+      "amount": 1907,
+      "bonus": 113,
+      "cashbackPercent": 5.9,
+      "platform": "BC.GAME",
+      "status": "AVAILABLE",
+      "createdAt": "2026-10-16T04:41:21.291Z"
+    },
+    {
+      "id": "ord_1006",
+      "orderNumber": "290109",
+      "amount": 2987,
+      "bonus": 176,
+      "cashbackPercent": 5.9,
+      "platform": "DAFABET",
+      "status": "AVAILABLE",
+      "createdAt": "2026-10-16T04:40:51.291Z"
+    },
+    {
+      "id": "ord_1007",
+      "orderNumber": "785572",
+      "amount": 3500,
+      "bonus": 207,
+      "cashbackPercent": 5.9,
+      "platform": "MELBET",
+      "status": "AVAILABLE",
+      "createdAt": "2026-10-16T04:40:21.291Z"
+    },
+    {
+      "id": "ord_1008",
+      "orderNumber": "342057",
+      "amount": 3599,
+      "bonus": 212,
+      "cashbackPercent": 5.9,
+      "platform": "BETWAY",
+      "status": "AVAILABLE",
+      "createdAt": "2026-10-16T04:39:51.291Z"
+    },
+    {
+      "id": "ord_1009",
+      "orderNumber": "993782",
+      "amount": 3998,
+      "bonus": 236,
+      "cashbackPercent": 5.9,
+      "platform": "4RABET",
+      "status": "AVAILABLE",
+      "createdAt": "2026-10-16T04:39:21.291Z"
+    },
+    {
+      "id": "ord_1010",
+      "orderNumber": "120770",
+      "amount": 4598,
+      "bonus": 271,
+      "cashbackPercent": 5.9,
+      "platform": "MOSTBET",
+      "status": "AVAILABLE",
+      "createdAt": "2026-10-16T04:38:51.291Z"
+    },
+    {
+      "id": "ord_1011",
+      "orderNumber": "489381",
+      "amount": 4876,
+      "bonus": 288,
+      "cashbackPercent": 5.9,
+      "platform": "STAKE",
+      "status": "AVAILABLE",
+      "createdAt": "2026-10-16T04:38:21.291Z"
+    },
+    {
+      "id": "ord_1012",
+      "orderNumber": "921667",
+      "amount": 5999,
+      "bonus": 420,
+      "cashbackPercent": 7,
+      "platform": "1WIN",
+      "status": "AVAILABLE",
+      "createdAt": "2026-10-16T04:37:51.291Z"
+    },
+    {
+      "id": "ord_1013",
+      "orderNumber": "675051",
+      "amount": 5987,
+      "bonus": 419,
+      "cashbackPercent": 7,
+      "platform": "PARIMATCH",
+      "status": "AVAILABLE",
+      "createdAt": "2026-10-16T04:37:21.291Z"
+    },
+    {
+      "id": "ord_1014",
+      "orderNumber": "133628",
+      "amount": 5688,
+      "bonus": 398,
+      "cashbackPercent": 7,
+      "platform": "BC.GAME",
+      "status": "AVAILABLE",
+      "createdAt": "2026-10-16T04:36:51.291Z"
+    },
+    {
+      "id": "ord_1015",
+      "orderNumber": "798624",
+      "amount": 5433,
+      "bonus": 380,
+      "cashbackPercent": 7,
+      "platform": "1XBET",
+      "status": "AVAILABLE",
+      "createdAt": "2026-10-16T04:36:21.291Z"
+    },
+    {
+      "id": "ord_1016",
+      "orderNumber": "726277",
+      "amount": 6789,
+      "bonus": 475,
+      "cashbackPercent": 7,
+      "platform": "DAFABET",
+      "status": "AVAILABLE",
+      "createdAt": "2026-10-16T04:35:51.291Z"
+    },
+    {
+      "id": "ord_1017",
+      "orderNumber": "128690",
+      "amount": 6543,
+      "bonus": 458,
+      "cashbackPercent": 7,
+      "platform": "MELBET",
+      "status": "AVAILABLE",
+      "createdAt": "2026-10-16T04:35:21.291Z"
+    },
+    {
+      "id": "ord_1018",
+      "orderNumber": "833354",
+      "amount": 7323,
+      "bonus": 513,
+      "cashbackPercent": 7,
+      "platform": "BETWAY",
+      "status": "AVAILABLE",
+      "createdAt": "2026-10-16T04:34:51.291Z"
+    },
+    {
+      "id": "ord_1019",
+      "orderNumber": "928953",
+      "amount": 7906,
+      "bonus": 553,
+      "cashbackPercent": 7,
+      "platform": "4RABET",
+      "status": "AVAILABLE",
+      "createdAt": "2026-10-16T04:34:21.291Z"
+    },
+    {
+      "id": "ord_1020",
+      "orderNumber": "359863",
+      "amount": 8096,
+      "bonus": 567,
+      "cashbackPercent": 7,
+      "platform": "MOSTBET",
+      "status": "AVAILABLE",
+      "createdAt": "2026-10-16T04:33:51.291Z"
+    },
+    {
+      "id": "ord_1021",
+      "orderNumber": "114377",
+      "amount": 8999,
+      "bonus": 630,
+      "cashbackPercent": 7,
+      "platform": "STAKE",
+      "status": "AVAILABLE",
+      "createdAt": "2026-10-16T04:33:21.291Z"
+    },
+    {
+      "id": "ord_1022",
+      "orderNumber": "280102",
+      "amount": 9876,
+      "bonus": 691,
+      "cashbackPercent": 7,
+      "platform": "1WIN",
+      "status": "AVAILABLE",
+      "createdAt": "2026-10-16T04:32:51.291Z"
+    },
+    {
+      "id": "ord_1023",
+      "orderNumber": "886425",
+      "amount": 9985,
+      "bonus": 699,
+      "cashbackPercent": 7,
+      "platform": "PARIMATCH",
+      "status": "AVAILABLE",
+      "createdAt": "2026-10-16T04:32:21.291Z"
+    },
+    {
+      "id": "ord_1024",
+      "orderNumber": "260661",
+      "amount": 10876,
+      "bonus": 870,
+      "cashbackPercent": 8,
+      "platform": "BC.GAME",
+      "status": "AVAILABLE",
+      "createdAt": "2026-10-16T04:31:51.291Z"
+    },
+    {
+      "id": "ord_1025",
+      "orderNumber": "233435",
+      "amount": 12876,
+      "bonus": 1030,
+      "cashbackPercent": 8,
+      "platform": "1XBET",
+      "status": "AVAILABLE",
+      "createdAt": "2026-10-16T04:31:21.291Z"
+    },
+    {
+      "id": "ord_1026",
+      "orderNumber": "270000",
+      "amount": 14665,
+      "bonus": 1173,
+      "cashbackPercent": 8,
+      "platform": "DAFABET",
+      "status": "AVAILABLE",
+      "createdAt": "2026-10-16T04:30:51.291Z"
+    },
+    {
+      "id": "ord_1027",
+      "orderNumber": "999332",
+      "amount": 15908,
+      "bonus": 1273,
+      "cashbackPercent": 8,
+      "platform": "MELBET",
+      "status": "AVAILABLE",
+      "createdAt": "2026-10-16T04:30:21.291Z"
+    },
+    {
+      "id": "ord_1028",
+      "orderNumber": "691389",
+      "amount": 16986,
+      "bonus": 1359,
+      "cashbackPercent": 8,
+      "platform": "BETWAY",
+      "status": "AVAILABLE",
+      "createdAt": "2026-10-16T04:29:51.291Z"
+    },
+    {
+      "id": "ord_1029",
+      "orderNumber": "793304",
+      "amount": 17997,
+      "bonus": 1440,
+      "cashbackPercent": 8,
+      "platform": "4RABET",
+      "status": "AVAILABLE",
+      "createdAt": "2026-10-16T04:29:21.291Z"
+    },
+    {
+      "id": "ord_1030",
+      "orderNumber": "830860",
+      "amount": 18086,
+      "bonus": 1447,
+      "cashbackPercent": 8,
+      "platform": "STAKE",
+      "status": "AVAILABLE",
+      "createdAt": "2026-10-16T04:28:51.291Z"
+    }
+  ],
+  "deposits": [
+    {
+      "id": "dep_1792740095362_299",
+      "userId": "656625",
+      "username": "User",
+      "mobile": "9811223344",
+      "amount": 2000,
+      "method": "PAY_GATEWAY",
+      "utr": "UTR123TEST",
+      "status": "APPROVED",
+      "createdAt": "2026-10-23 07:21:35",
+      "reviewedAt": "2026-10-23 07:21:43",
+      "reviewNote": "Approved by Admin",
+      "credited": true
+    },
+    {
+      "id": "dep_1792135988997_532",
+      "userId": "656625",
+      "username": "Kavita",
+      "mobile": "9811223344",
+      "amount": 500,
+      "method": "UPI",
+      "utr": "TESTUTR12345",
+      "status": "APPROVED",
+      "createdAt": "2026-10-16 07:33:08",
+      "reviewedAt": "2026-10-16 07:33:13",
+      "reviewNote": "Approved via Admin"
+    },
+    {
+      "id": "dep_1792129020790_714",
+      "userId": "879557",
+      "username": "User",
+      "mobile": "",
+      "amount": 1000,
+      "method": "UPI",
+      "utr": "UPI493829103921",
+      "status": "APPROVED",
+      "createdAt": "2026-10-16 05:37:00",
+      "screenshotUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+      "reviewedAt": "2026-10-16 08:23:17",
+      "reviewNote": "Approved by Admin"
+    },
+    {
+      "id": "dep_1792125821330_358",
+      "userId": "879557",
+      "username": "TestReferee",
+      "mobile": "9876543210",
+      "amount": 587,
+      "method": "PAY_GATEWAY",
+      "utr": "Order #542198 Proof",
+      "status": "APPROVED",
+      "createdAt": "2026-10-16 04:43:41",
+      "screenshotUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg==",
+      "orderNumber": "542198",
+      "reviewedAt": "2026-10-16 04:44:04",
+      "reviewNote": "Approved payment"
+    }
+  ],
+  "withdrawals": [
+    {
+      "id": "wd_1792740071203_746",
+      "userId": "656625",
+      "username": "Kavita Sharma",
+      "mobile": "9811223344",
+      "amount": 1000,
+      "bankDetails": {
+        "bankName": "SBI",
+        "accountNumber": "123456789",
+        "ifsc": "SBIN0001234",
+        "accountHolder": "Kavita Sharma"
+      },
+      "status": "REJECTED",
+      "createdAt": "2026-10-23 07:21:11",
+      "reviewedAt": "2026-10-23 07:21:24",
+      "reviewNote": "Test rejection and refund",
+      "refunded": true
+    },
+    {
+      "id": "wd_1792129005144_224",
+      "userId": "879557",
+      "username": "TestReferee",
+      "mobile": "9876543210",
+      "amount": 300,
+      "bankDetails": {
+        "bankName": "SBI",
+        "accountNumber": "12345678901",
+        "ifsc": "SBIN0001234",
+        "accountHolder": "Test"
+      },
+      "status": "PENDING",
+      "createdAt": "2026-10-16 05:36:45"
+    },
+    {
+      "id": "wd_1792125833657_283",
+      "userId": "237646",
+      "username": "vikram_singh",
+      "mobile": "9823418290",
+      "amount": 500,
+      "bankDetails": {
+        "bankName": "State Bank of India",
+        "accountNumber": "1234567890",
+        "accountHolder": "VIKRAM SINGH",
+        "ifsc": "SBIN0001234"
+      },
+      "status": "PENDING",
+      "createdAt": "2026-10-16 04:43:53"
+    }
+  ],
+  "referrals": [
+    {
+      "id": "ref_1792128993584_468",
+      "inviterId": "237645",
+      "inviterMobile": "7667340425",
+      "refereeId": "656625",
+      "refereeMobile": "9811223344",
+      "refereeUsername": "Kavita",
+      "ordersCompleted": 0,
+      "targetOrders": 5,
+      "rewardAmount": 200,
+      "status": "IN_PROGRESS",
+      "createdAt": "2026-10-16 05:36:33"
+    },
+    {
+      "id": "ref_1792125801292_956",
+      "inviterId": "237645",
+      "inviterMobile": "7667340425",
+      "refereeId": "879557",
+      "refereeMobile": "9876543210",
+      "refereeUsername": "TestReferee",
+      "ordersCompleted": 0,
+      "targetOrders": 5,
+      "rewardAmount": 200,
+      "status": "IN_PROGRESS",
+      "createdAt": "2026-10-16 04:43:21"
+    },
+    {
+      "id": "ref_101",
+      "inviterId": "237645",
+      "inviterMobile": "7667340425",
+      "refereeId": "237646",
+      "refereeMobile": "9823418290",
+      "refereeUsername": "vikram_singh",
+      "ordersCompleted": 5,
+      "targetOrders": 5,
+      "rewardAmount": 200,
+      "status": "PENDING_APPROVAL",
+      "createdAt": "2026-10-11 09:12:00"
+    },
+    {
+      "id": "ref_102",
+      "inviterId": "237645",
+      "inviterMobile": "7667340425",
+      "refereeId": "237647",
+      "refereeMobile": "9123456780",
+      "refereeUsername": "amit_kumar",
+      "ordersCompleted": 3,
+      "targetOrders": 5,
+      "rewardAmount": 200,
+      "status": "IN_PROGRESS",
+      "createdAt": "2026-10-12 14:45:10"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "ntf_1792740103737",
+      "userId": "656625",
+      "title": "Deposit Approved! 💰",
+      "message": "Your deposit of ₹2,000 has been approved and credited to your wallet!",
+      "type": "DEPOSIT",
+      "createdAt": "2026-10-23 07:21:43",
+      "read": false
+    },
+    {
+      "id": "ntf_1792740095362",
+      "userId": "656625",
+      "title": "Deposit Submitted",
+      "message": "Deposit request of ₹2,000 (Order #UTR123TEST) is under review by admin.",
+      "type": "DEPOSIT",
+      "createdAt": "2026-10-23 07:21:35",
+      "read": false
+    },
+    {
+      "id": "ntf_1792740084301",
+      "userId": "656625",
+      "title": "Withdrawal Rejected (Refunded)",
+      "message": "₹1,000 withdrawal was rejected and refunded to your balance: Test rejection and refund",
+      "type": "WITHDRAWAL",
+      "createdAt": "2026-10-23 07:21:24",
+      "read": false
+    },
+    {
+      "id": "ntf_1792740071203",
+      "userId": "656625",
+      "title": "Withdrawal Submitted ⏳",
+      "message": "Withdrawal request for ₹1,000 to SBI has been placed.",
+      "type": "WITHDRAWAL",
+      "createdAt": "2026-10-23 07:21:11",
+      "read": false
+    },
+    {
+      "id": "ntf_1792231934441",
+      "userId": "test_u_999",
+      "title": "Deposit Approved! 💰",
+      "message": "Your deposit of ₹150 has been approved and credited to your wallet!",
+      "type": "DEPOSIT",
+      "createdAt": "2026-10-17 10:12:14",
+      "read": false
+    },
+    {
+      "id": "ntf_1792139461980",
+      "userId": "656625",
+      "title": "Deposit Approved! 💰",
+      "message": "Your deposit of ₹300 has been approved and credited to your wallet!",
+      "type": "DEPOSIT",
+      "createdAt": "2026-10-16 08:31:01",
+      "read": false
+    },
+    {
+      "id": "ntf_1792139461955",
+      "userId": "656625",
+      "title": "Deposit Submitted",
+      "message": "Deposit request of ₹300 (Order #UTR_TEST_1X_CHECK) is under review by admin.",
+      "type": "DEPOSIT",
+      "createdAt": "2026-10-16 08:31:01",
+      "read": false
+    },
+    {
+      "id": "ntf_1792138997435",
+      "userId": "879557",
+      "title": "Deposit Approved! 💰",
+      "message": "Your deposit of ₹1,000 has been approved and credited to your wallet!",
+      "type": "DEPOSIT",
+      "createdAt": "2026-10-16 08:23:17",
+      "read": false
+    },
+    {
+      "id": "ntf_1792138989515",
+      "userId": "879557",
+      "title": "Deposit Approved! 💰",
+      "message": "Your deposit of ₹1,000 has been approved and credited to your wallet!",
+      "type": "DEPOSIT",
+      "createdAt": "2026-10-16 08:23:09",
+      "read": false
+    },
+    {
+      "id": "ntf_1792135993903",
+      "userId": "656625",
+      "title": "Deposit Approved! 💰",
+      "message": "Your deposit of ₹500 has been approved and credited to your wallet!",
+      "type": "DEPOSIT",
+      "createdAt": "2026-10-16 07:33:13",
+      "read": false
+    },
+    {
+      "id": "ntf_1792135988997",
+      "userId": "656625",
+      "title": "Deposit Submitted",
+      "message": "Deposit request of ₹500 (Order #TESTUTR12345) is under review by admin.",
+      "type": "DEPOSIT",
+      "createdAt": "2026-10-16 07:33:09",
+      "read": false
+    },
+    {
+      "id": "ntf_1792129020790",
+      "userId": "879557",
+      "title": "Deposit Submitted",
+      "message": "Deposit request of ₹1,000 (Order #UPI493829103921) is under review by admin.",
+      "type": "DEPOSIT",
+      "createdAt": "2026-10-16 05:37:00",
+      "read": false
+    },
+    {
+      "id": "ntf_1792129005144",
+      "userId": "879557",
+      "title": "Withdrawal Submitted ⏳",
+      "message": "Withdrawal request for ₹300 to SBI has been placed.",
+      "type": "WITHDRAWAL",
+      "createdAt": "2026-10-16 05:36:45",
+      "read": false
+    },
+    {
+      "id": "ntf_1792128993584",
+      "userId": "237645",
+      "title": "🤝 New Friend Joined!",
+      "message": "Your friend (9811223344) joined using your invite code. When they complete 5 orders, you will receive ₹200!",
+      "type": "INVITE",
+      "createdAt": "2026-10-16 05:36:33",
+      "read": false
+    },
+    {
+      "id": "ntf_1792125844681",
+      "userId": "879557",
+      "title": "Deposit Approved! 💰",
+      "message": "Your deposit of ₹587 has been approved and credited to your wallet!",
+      "type": "DEPOSIT",
+      "createdAt": "2026-10-16 04:44:04",
+      "read": false
+    },
+    {
+      "id": "ntf_1792125833657",
+      "userId": "237646",
+      "title": "Withdrawal Submitted ⏳",
+      "message": "Withdrawal request for ₹500 to State Bank of India has been placed.",
+      "type": "WITHDRAWAL",
+      "createdAt": "2026-10-16 04:43:53",
+      "read": false
+    },
+    {
+      "id": "ntf_1792125821330",
+      "userId": "879557",
+      "title": "Deposit Submitted",
+      "message": "Deposit request of ₹587 (Order #542198) is under review by admin.",
+      "type": "DEPOSIT",
+      "createdAt": "2026-10-16 04:43:41",
+      "read": false
+    },
+    {
+      "id": "ntf_1792125801292",
+      "userId": "237645",
+      "title": "🤝 New Friend Joined!",
+      "message": "Your friend (9876543210) joined using your invite code. When they complete 5 orders, you will receive ₹200!",
+      "type": "INVITE",
+      "createdAt": "2026-10-16 04:43:21",
+      "read": false
+    }
+  ],
+  "config": {
+    "cashbackRate": 5.9,
+    "inviteRewardAmount": 200,
+    "inviteOrdersRequired": 5,
+    "depositUpiId": "watchpay.official@axl",
+    "depositUpiName": "WatchPay Merchant Services",
+    "usdtTrc20Address": "TX7nKm9j2kLs4m8Np6Pq2RtVwXyZ1AbCdE",
+    "usdtRateInr": 112,
+    "isAutoSoldOutActive": true,
+    "soldOutIntervalSeconds": 3.5,
+    "telegramSupportUrl": "https://t.me/+wd6As_DpBWxmNmU1"
+  },
+  "visitors": [
+    {
+      "id": "vis_1792231917635_843",
+      "mobile": "9988776655",
+      "ipAddress": "127.0.0.1",
+      "device": "Android Phone",
+      "browserInfo": "curl/7.88.1",
+      "sourceUrl": "https://watchpay.app/?phone=9988776655&ref=766734",
+      "status": "REGISTERED",
+      "firstClickedAt": "2026-10-17 10:11:57",
+      "lastActiveAt": "2026-10-17 10:11:57",
+      "clickCount": 1
+    }
+  ]
+}
